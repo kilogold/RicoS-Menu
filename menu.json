@@ -1796,6 +1796,13 @@
             "en": "Bacon",
             "es": "Tocineta"
           }
+        },
+        {
+          "id": "opt_side_turkey",
+          "label": {
+            "en": "Turkey slices",
+            "es": "Jamon de pavo",
+          }
         }
       ]
     },
