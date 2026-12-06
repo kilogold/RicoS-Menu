@@ -1,6 +1,6 @@
 {
-  "catalogVersion": 101,
-  "publishedAt": "2026-12-06T18:36:14.000Z",
+  "catalogVersion": 102,
+  "publishedAt": "2026-12-06T18:44:05.000Z",
   "restaurant": {
     "en": "RicoS",
     "es": "RicoS"
@@ -2249,8 +2249,15 @@
         {
           "id": "opt_drink_coke",
           "label": {
-            "en": "Coke",
+            "en": "Coca-Cola",
             "es": "Coca-Cola"
+          }
+        },
+        {
+          "id": "opt_drink_diet_coke",
+          "label": {
+            "en": "Diet Coke",
+            "es": "Diet-Coke"
           }
         },
         {
@@ -2261,10 +2268,24 @@
           }
         },
         {
-          "id": "opt_drink_diet_coke",
+          "id": "opt_refresco_fanta_china",
           "label": {
-            "en": "Diet Coke",
-            "es": "Coca-Cola Light"
+            "en": "Fanta China",
+            "es": "Fanta-China"
+          }
+        },
+        {
+          "id": "opt_refresco_iced_tea",
+          "label": {
+            "en": "Iced Tea",
+            "es": "Iced Tea"
+          }
+        },
+        {
+          "id": "opt_refresco_lemonade",
+          "label": {
+            "en": "Lemonade",
+            "es": "Lemonade"
           }
         }
       ],
