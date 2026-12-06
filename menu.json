@@ -860,7 +860,7 @@
       "id": "cat_salads",
       "title": {
         "en": "Salads",
-        "es": "Salads"
+        "es": "Ensaladas"
       },
       "notes": [],
       "items": [
@@ -1077,6 +1077,9 @@
         "es": "Pechugas"
       },
       "notes": [],
+      "modifierGroupRefs": [
+        "mod_criollo_side"
+      ],
       "items": [
         {
           "id": "item_pechuga_pollo_rellena",
@@ -1123,14 +1126,18 @@
             "es": "Pechuga a la Parmesana"
           },
           "description": {
-            "en": "Breaded chicken breast, marinara sauce, and mozzarella.",
-            "es": "Pechuga empanada, salsa marinara y queso mozzarella."
+            "en": "Chicken breast with marinara sauce and mozzarella.",
+            "es": "Pechuga de pollo con salsa marinara y queso mozzarella."
           },
           "priceCents": 1599,
           "station": "B",
           "thumbnailPathname": "menu-thumbnails/fallback.webp",
           "salesTaxRate": 0.06,
-          "municipalTaxRate": 0.01
+          "municipalTaxRate": 0.01,
+          "modifierGroupRefs": [
+            "mod_pechuga_parmesana_preparation",
+            "mod_criollo_side"
+          ]
         }
       ]
     },
@@ -2483,6 +2490,33 @@
           "label": {
             "en": "Garlic (Ajillo)",
             "es": "Al ajillo"
+          }
+        }
+      ]
+    },
+    "mod_pechuga_parmesana_preparation": {
+      "id": "mod_pechuga_parmesana_preparation",
+      "title": {
+        "en": "Preparation",
+        "es": "Preparación"
+      },
+      "selectionType": "single",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "opt_parmesana_frito_empanado",
+          "label": {
+            "en": "Breaded and Fried",
+            "es": "Frito empanado"
+          }
+        },
+        {
+          "id": "opt_parmesana_plancha",
+          "label": {
+            "en": "Griddled",
+            "es": "A la plancha"
           }
         }
       ]
