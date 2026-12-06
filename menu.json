@@ -1,6 +1,6 @@
 {
-  "catalogVersion": 100,
-  "publishedAt": "2026-12-06T18:00:24.000Z",
+  "catalogVersion": 101,
+  "publishedAt": "2026-12-06T18:36:14.000Z",
   "restaurant": {
     "en": "RicoS",
     "es": "RicoS"
@@ -555,8 +555,6 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_sandwich_bread",
-            "mod_tortilla_type",
             "mod_sandwich_format",
             "mod_combo_side",
             "mod_combo_drink"
@@ -578,8 +576,6 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_sandwich_bread",
-            "mod_tortilla_type",
             "mod_sandwich_format",
             "mod_combo_side",
             "mod_combo_drink"
@@ -601,8 +597,6 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_sandwich_bread",
-            "mod_tortilla_type",
             "mod_sandwich_format",
             "mod_combo_side",
             "mod_combo_drink"
@@ -624,8 +618,6 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_sandwich_bread",
-            "mod_tortilla_type",
             "mod_sandwich_format",
             "mod_combo_side",
             "mod_combo_drink"
@@ -647,8 +639,6 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_sandwich_bread",
-            "mod_tortilla_type",
             "mod_sandwich_format",
             "mod_combo_side",
             "mod_combo_drink"
@@ -691,8 +681,6 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_sandwich_bread",
-            "mod_tortilla_type",
             "mod_sandwich_format",
             "mod_combo_side",
             "mod_combo_drink"
@@ -714,8 +702,6 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_sandwich_bread",
-            "mod_tortilla_type",
             "mod_sandwich_format",
             "mod_combo_side",
             "mod_combo_drink"
@@ -737,8 +723,6 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_sandwich_bread",
-            "mod_tortilla_type",
             "mod_sandwich_format",
             "mod_combo_side",
             "mod_combo_drink"
@@ -1097,7 +1081,8 @@
           "salesTaxRate": 0.06,
           "municipalTaxRate": 0.01,
           "modifierGroupRefs": [
-            "mod_pechuga_rellena_mofongo"
+            "mod_pechuga_rellena_mofongo",
+            "mod_criollo_side"
           ]
         },
         {
@@ -1338,6 +1323,10 @@
           "es": "En salsa criolla / al ajillo o mantequilla."
         }
       ],
+      "modifierGroupRefs": [
+        "mod_mariscos_preparation",
+        "mod_criollo_side"
+      ],
       "items": [
         {
           "id": "item_filete_de_mero",
@@ -1353,11 +1342,7 @@
           "station": "B",
           "thumbnailPathname": "menu-thumbnails/fallback.webp",
           "salesTaxRate": 0.06,
-          "municipalTaxRate": 0.01,
-          "modifierGroupRefs": [
-            "mod_mariscos_preparation",
-            "mod_new_mu4h1hte_02"
-          ]
+          "municipalTaxRate": 0.01
         },
         {
           "id": "item_filete_de_dorado",
@@ -1373,10 +1358,7 @@
           "station": "B",
           "thumbnailPathname": "menu-thumbnails/fallback.webp",
           "salesTaxRate": 0.06,
-          "municipalTaxRate": 0.01,
-          "modifierGroupRefs": [
-            "mod_mariscos_preparation"
-          ]
+          "municipalTaxRate": 0.01
         },
         {
           "id": "item_mariscos_camarones",
@@ -1392,10 +1374,7 @@
           "station": "B",
           "thumbnailPathname": "menu-thumbnails/fallback.webp",
           "salesTaxRate": 0.06,
-          "municipalTaxRate": 0.01,
-          "modifierGroupRefs": [
-            "mod_mariscos_preparation"
-          ]
+          "municipalTaxRate": 0.01
         }
       ]
     },
@@ -2195,73 +2174,6 @@
         }
       ]
     },
-    "mod_sandwich_bread": {
-      "id": "mod_sandwich_bread",
-      "title": {
-        "en": "Bread",
-        "es": "Pan"
-      },
-      "selectionType": "single",
-      "required": true,
-      "minSelections": 1,
-      "maxSelections": 1,
-      "options": [
-        {
-          "id": "opt_bread_regular",
-          "label": {
-            "en": "Regular",
-            "es": "Regular"
-          }
-        },
-        {
-          "id": "opt_bread_whole_wheat",
-          "label": {
-            "en": "Whole Wheat",
-            "es": "Trigo Integral"
-          }
-        },
-        {
-          "id": "opt_bread_tortilla_wrap",
-          "label": {
-            "en": "Tortilla (Wrap)",
-            "es": "Tortilla (Wrap)"
-          }
-        }
-      ]
-    },
-    "mod_tortilla_type": {
-      "id": "mod_tortilla_type",
-      "title": {
-        "en": "Tortilla",
-        "es": "Tortilla"
-      },
-      "selectionType": "single",
-      "required": true,
-      "minSelections": 1,
-      "maxSelections": 1,
-      "options": [
-        {
-          "id": "opt_tortilla_spinach",
-          "label": {
-            "en": "Spinach",
-            "es": "Espinaca"
-          }
-        },
-        {
-          "id": "opt_tortilla_regular",
-          "label": {
-            "en": "Regular",
-            "es": "Regular"
-          }
-        }
-      ],
-      "visibleWhen": {
-        "groupId": "mod_sandwich_bread",
-        "optionIds": [
-          "opt_bread_tortilla_wrap"
-        ]
-      }
-    },
     "mod_sandwich_format": {
       "id": "mod_sandwich_format",
       "title": {
@@ -2375,10 +2287,17 @@
       "maxSelections": 1,
       "options": [
         {
-          "id": "opt_criollo_side_mofongo",
+          "id": "opt_criollo_side_mofongo_platano",
           "label": {
-            "en": "Plantain or Cassava Mofongo",
-            "es": "Mofongo de platano o yuca"
+            "en": "Plantain Mofongo",
+            "es": "Mofongo de plátano"
+          }
+        },
+        {
+          "id": "opt_criollo_side_mofongo_yuca",
+          "label": {
+            "en": "Cassava Mofongo",
+            "es": "Mofongo de yuca"
           }
         },
         {
@@ -2463,6 +2382,13 @@
           "label": {
             "en": "Cassava (Yuca)",
             "es": "Yuca"
+          }
+        },
+        {
+          "id": "opt_rellena_mofongo_amarillo",
+          "label": {
+            "en": "Sweet Plantain",
+            "es": "Amarillo"
           }
         }
       ]
